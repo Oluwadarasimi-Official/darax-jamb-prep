@@ -49,7 +49,7 @@ export default function Landing() {
     <div className="min-h-screen">
       {/* ------------------------------------------------------------ header */}
       <header className="sticky top-0 z-40 border-b border-[var(--card-border)] bg-white/90 backdrop-blur">
-        <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3">
+        <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-3 py-3 sm:gap-3 sm:px-4">
           <Logo />
           <nav className="hidden items-center gap-6 text-sm font-medium md:flex" aria-label="Site">
             <a href="#features" className="muted hover:text-ink">Features</a>
@@ -58,9 +58,9 @@ export default function Landing() {
             <a href="#about" className="muted hover:text-ink">About us</a>
             <a href="#faq" className="muted hover:text-ink">FAQ</a>
           </nav>
-          <div className="flex items-center gap-2">
-            <Link href="/login" className="btn-ghost text-sm">Log in</Link>
-            <Link href="/signup" className="btn-primary text-sm">Get started free</Link>
+          <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
+            <Link href="/login" className="btn-ghost whitespace-nowrap !px-3 !py-2 text-[13px] sm:!px-[.95rem] sm:!py-[.62rem] sm:text-sm">Log in</Link>
+            <Link href="/signup" className="btn-primary whitespace-nowrap !px-3 !py-2 text-[13px] sm:!px-[1.15rem] sm:!py-[.72rem] sm:text-sm">Get started free</Link>
           </div>
         </div>
       </header>

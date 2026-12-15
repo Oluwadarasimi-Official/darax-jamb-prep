@@ -12,9 +12,9 @@ export function Logo({ size = 44, withWordmark = true }: { size?: number; withWo
         style={{ width: size, height: size, objectFit: 'contain', borderRadius: 10, flexShrink: 0 }}
       />
       {withWordmark && (
-        <span className="leading-tight">
-          <span className="block font-extrabold tracking-tight text-ink text-[15px]">Official Darax</span>
-          <span className="block text-[11px] tracking-[0.18em] text-accent/80 font-semibold">FREE JAMB PREP</span>
+        <span className="leading-tight whitespace-nowrap">
+          <span className="block font-extrabold tracking-tight text-ink text-[13px] sm:text-[15px]">Official Darax</span>
+          <span className="block text-[9px] tracking-[0.14em] text-accent/80 font-semibold sm:text-[11px] sm:tracking-[0.18em]">FREE JAMB PREP</span>
         </span>
       )}
     </span>
